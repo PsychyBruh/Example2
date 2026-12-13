@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --border: 222 5% 95%;
+    --primary: 215 91% 51%;
+    --secondary: 142 76% 36%;
+    --accent: 17 80% 40%;
+    --muted: 210 40% 96%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 11%;
+    --border: 222 5% 20%;
+    --primary: 215 91% 51%;
+    --secondary: 142 76% 36%;
+    --accent: 17 80% 40%;
+    --muted: 215 28% 17%;
+  }
+}
