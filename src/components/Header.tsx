@@ -8,19 +8,22 @@ export default function Header() {
           <Link href="/" className="text-2xl font-bold text-primary">
             FakeBusiness
           </Link>
-          <nav>
-            <div className="flex gap-8">
-              <Link href="#services" className="text-gray-700 hover:text-primary transition-colors">
-                Services
-              </Link>
-              <Link href="#about" className="text-gray-700 hover:text-primary transition-colors">
-                About
-              </Link>
-              <Link href="#contact" className="text-gray-700 hover:text-primary transition-colors">
-                Contact
-              </Link>
-            </div>
+          <nav className="hidden md:flex items-center gap-8">
+            <Link href="#services" className="text-muted hover:text-primary transition-colors">
+              Services
+            </Link>
+            <Link href="#about" className="text-muted hover:text-primary transition-colors">
+              About
+            </Link>
+            <Link href="#contact" className="text-muted hover:text-primary transition-colors">
+              Contact
+            </Link>
           </nav>
+          <div className="hidden md:block">
+            <a href="#contact" className="bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition-colors">
+              Get Started
+            </a>
+          </div>
         </div>
       </div>
     </header>
