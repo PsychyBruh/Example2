@@ -6,7 +6,7 @@ import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
-    <main className="flex flex-col min-h-screen">
+    <main className="min-h-screen">
       <Header />
       <Hero />
       <Services />
